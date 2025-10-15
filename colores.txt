@@ -1,0 +1,11 @@
+#333333 – Gris oscuro (usado en el texto y detalles)
+
+#4AB69C – Verde agua / turquesa (color principal de la valija)
+
+#292929 – Negro grisáceo (bordes y sombras del texto)
+
+#000000 – Negro puro (avión y texto “Todo a bordo”)
+
+#FFACAE – Rosa claro (fondo del texto “Artículos de viajes”)
+
+#004A4F – Verde azulado oscuro (detalles de contraste)
